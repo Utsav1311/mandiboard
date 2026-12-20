@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect width="1100" height="620" fill="#f8fafc"/>
+<text x="550" y="52" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#0f172a">STATIC WEBSITE ARCHITECTURE</text>
+<text x="550" y="82" text-anchor="middle" font-family="Arial" font-size="16" fill="#475569">Manual file update and static hosting / CDN delivery</text>
+<rect x="60" y="210" width="250" height="130" rx="14" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="185.0" y="244" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#0f172a">Clerk / Office</text>
+<text x="185.0" y="274" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Edits prices.json at 10:00 a.m.</text><rect x="410" y="210" width="280" height="130" rx="14" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="550.0" y="244" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#0f172a">Static files</text>
+<text x="550.0" y="274" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">HTML + CSS + JS + prices.json</text><rect x="770" y="210" width="270" height="130" rx="14" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="905.0" y="244" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#0f172a">Static host / CDN</text>
+<text x="905.0" y="274" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Publishes and caches files</text><rect x="410" y="440" width="280" height="110" rx="14" fill="#f3e8ff" stroke="#334155" stroke-width="2"/>
+<text x="550.0" y="474" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#0f172a">Farmer browser</text>
+<text x="550.0" y="504" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Downloads files and displays prices</text><line x1="310" y1="275" x2="410" y2="275" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="360.0" y="265.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">manual edit + deploy</text><line x1="690" y1="275" x2="770" y2="275" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="730.0" y="265.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">publish</text><line x1="905" y1="340" x2="550" y2="440" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="727.5" y="380.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">HTTPS file response</text>
+</svg>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>District Mandi Price Board</title>
+</head>
+<body>
+  <header>
+    <h1>District Mandi Price Board</h1>
+    <p>Daily wholesale prices for farmers</p>
+    <p id="last-updated">Last updated: Not available</p>
+  </header>
+  <main>
+    <section aria-labelledby="prices-heading">
+      <h2 id="prices-heading">Today's commodity prices</h2>
+      <label for="commodity-search">Search commodity</label>
+      <input id="commodity-search" type="search">
+      <table>
+        <thead>
+          <tr>
+            <th>Commodity</th><th>Category</th><th>Market</th>
+            <th>Price</th><th>Unit</th>
+          </tr>
+        </thead>
+        <tbody id="price-rows">
+          <!-- Static: rows can be pre-rendered. Dynamic: JavaScript fills this body from API JSON. -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <footer>
+    <p>Confirm the date and market before making a trading decision.</p>
+  </footer>
+</body>
+</html>

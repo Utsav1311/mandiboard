@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MandiBoard agricultural market price information system">
+  <title>MandiBoard | Market Price Board</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="MandiBoard home"><span class="brand-mark">M</span><span>Mandi<span class="brand-accent">Board</span><small>AGRICULTURAL MARKET PRICE BOARD</small></span></a>
+    <nav><a href="#prices">Market prices</a><a href="#about">About</a><button class="button button-outline" id="openAdmin">Admin panel</button></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="live-dot"></span> MARKET INFORMATION, MADE SIMPLE</span>
+        <h1>Know your market.<br><em>Grow with confidence.</em></h1>
+        <p>Check agricultural commodity prices before you travel to the market. Clear information for better decisions.</p>
+        <a class="button button-primary" href="#prices">Explore today's prices <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of fresh farm produce">
+        <div class="sun"></div><div class="produce produce-one">🥬</div><div class="produce produce-two">🍅</div><div class="produce produce-three">🌽</div><div class="produce produce-four">🧅</div>
+        <div class="art-caption"><strong>Farm to market</strong><span>Information at your fingertips</span></div>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Market summary">
+      <article class="stat-card"><span class="stat-icon">▦</span><div><strong id="commodityCount">—</strong><span>Commodities listed</span></div></article>
+      <article class="stat-card"><span class="stat-icon">◷</span><div><strong id="lastUpdated">Loading</strong><span>Latest data update</span></div></article>
+      <article class="stat-card"><span class="stat-icon">⌖</span><div><strong id="marketName">Main Market</strong><span>Market location</span></div></article>
+    </section>
+
+    <section class="prices-section" id="prices">
+      <div class="section-heading"><div><span class="eyebrow">MARKET RATE DIRECTORY</span><h2>Today's commodity prices</h2><p>Browse the available commodities and compare their listed rates.</p></div><button class="button button-outline" id="refreshButton">↻ Refresh prices</button></div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search commodity or market..." autocomplete="off"></label>
+        <label class="filter-label">Category <select id="categoryFilter"><option value="All">All categories</option></select></label>
+        <label class="filter-label">Sort <select id="sortFilter"><option value="name">Name A–Z</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></label>
+      </div>
+      <div class="table-wrap">
+        <table><thead><tr><th>COMMODITY</th><th>CATEGORY</th><th>MARKET</th><th>PRICE / UNIT</th><th>LAST UPDATED</th></tr></thead><tbody id="priceRows"><tr><td colspan="5" class="empty-state">Loading market prices...</td></tr></tbody></table>
+      </div>
+      <p class="data-note"><span>ⓘ</span> Demonstration data only. Always verify prices with the official market authority before making a transaction.</p>
+    </section>
+
+    <section class="about-section" id="about"><div><span class="eyebrow">ABOUT MANDIBOARD</span><h2>Less uncertainty.<br><em>More informed decisions.</em></h2></div><p>MandiBoard is a digital alternative to a physical market notice board. It helps farmers access commodity rates online, while authorized market staff can maintain the information through a simple admin panel.</p></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="/"><span class="brand-mark">M</span><span>Mandi<span class="brand-accent">Board</span></span></a><span>Built to make market information more accessible.</span><span>© <span id="year"></span> MandiBoard</span></footer>
+
+  <dialog id="adminDialog" class="admin-dialog">
+    <div class="dialog-header"><div><span class="eyebrow">MARKET MANAGEMENT</span><h2>Administrator panel</h2></div><button class="icon-button" id="closeAdmin" aria-label="Close">×</button></div>
+    <form id="adminKeyForm" class="admin-key-form"><label>Admin key<input id="adminKey" type="password" placeholder="Enter demo admin key" required></label><button class="button button-primary" type="submit">Unlock panel</button></form>
+    <p id="adminMessage" class="form-message" role="status"></p>
+    <section id="adminTools" hidden>
+      <div class="admin-form-heading"><h3 id="formTitle">Add a commodity</h3><button type="button" class="text-button" id="resetForm">Clear form</button></div>
+      <form id="commodityForm">
+        <input type="hidden" id="commodityId">
+        <div class="form-grid">
+          <label>Commodity name<input id="commodityName" maxlength="80" required placeholder="e.g. Onion"></label>
+          <label>Category<select id="commodityCategory"><option>Vegetables</option><option>Grains</option><option>Pulses & Oilseeds</option><option>Cash Crops</option><option>Spices</option><option>Fruits</option><option>Other</option></select></label>
+          <label>Price (₹)<input id="commodityPrice" type="number" min="0" max="100000000" step="0.01" required placeholder="2500"></label>
+          <label>Unit<input id="commodityUnit" value="quintal" maxlength="30" required></label>
+          <label class="full-field">Market name<input id="commodityMarket" value="Main Market" required></label>
+        </div>
+        <button class="button button-primary full-button" type="submit" id="saveCommodity">Save commodity</button>
+      </form>
+      <h3 class="manage-title">Manage listed commodities</h3><div id="adminList" class="admin-list"></div>
+    </section>
+    <p class="security-note">Demo authentication only. Do not use the sample key or this setup for a public production deployment.</p>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+MandiBoard architecture assets:
+- docs/static-architecture.svg: manual file edit -> static hosting/CDN -> farmer browser.
+- docs/dynamic-architecture.svg: browser -> Express web server -> API/application logic -> SQLite database.
+- docs/hybrid-architecture.svg: clerk updates database; server generates JSON snapshot; CDN serves cached assets/data.
+Open the SVG files in a browser or include them in the README/GitHub repository.

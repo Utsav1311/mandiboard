@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="1100" height="650" fill="#f7faf5"/>
+<text x="550" y="55" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#173c2a">MandiBoard – Vanilla JavaScript Architecture</text>
+<rect x="300" y="100" width="500" height="115" rx="18" fill="#e6f1e5" stroke="#246b45" stroke-width="2"/>
+<text x="550" y="145" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#173c2a">Browser / Presentation Layer</text>
+<text x="550" y="180" text-anchor="middle" font-family="Arial" font-size="18" fill="#42634c">HTML5 + CSS3 + Vanilla JavaScript</text>
+<path d="M550 215 V280" stroke="#246b45" stroke-width="4" fill="none"/><path d="M540 267 L550 282 L560 267" stroke="#246b45" stroke-width="4" fill="none"/>
+<text x="570" y="255" font-family="Arial" font-size="15" fill="#42634c">HTTP / fetch / JSON</text>
+<rect x="300" y="290" width="500" height="120" rx="18" fill="#eaf0f8" stroke="#4779a8" stroke-width="2"/>
+<text x="550" y="337" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#244b70">Application / API Layer</text>
+<text x="550" y="373" text-anchor="middle" font-family="Arial" font-size="18" fill="#42617c">Node.js + Express + Validation</text>
+<path d="M550 410 V475" stroke="#246b45" stroke-width="4" fill="none"/><path d="M540 462 L550 477 L560 462" stroke="#246b45" stroke-width="4" fill="none"/>
+<text x="570" y="450" font-family="Arial" font-size="15" fill="#42634c">SQL queries</text>
+<rect x="300" y="485" width="500" height="105" rx="18" fill="#f5edda" stroke="#b18a35" stroke-width="2"/>
+<text x="550" y="528" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#765b20">Data Layer</text>
+<text x="550" y="562" text-anchor="middle" font-family="Arial" font-size="18" fill="#765b20">SQLite – commodities table</text>
+<text x="550" y="625" text-anchor="middle" font-family="Arial" font-size="13" fill="#718076">One Express server serves the static frontend and the REST API on port 4000.</text>
+</svg>

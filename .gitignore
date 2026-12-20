@@ -1,0 +1,5 @@
+node_modules/
+server/mandiboard.sqlite
+server/mandiboard.sqlite-shm
+server/mandiboard.sqlite-wal
+.DS_Store

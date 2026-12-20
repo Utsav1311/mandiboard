@@ -1,0 +1,232 @@
+{
+  "generatedAt": "2026-12-19T18:16:31.435Z",
+  "notice": "Demo snapshot. Confirm rates with the official market source.",
+  "count": 25,
+  "prices": [
+    {
+      "id": 19,
+      "name": "Bajra",
+      "category": "Grains",
+      "price": 2450,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 4,
+      "name": "Brinjal",
+      "category": "Vegetables",
+      "price": 2200,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 5,
+      "name": "Cabbage",
+      "category": "Vegetables",
+      "price": 1400,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 9,
+      "name": "Carrot",
+      "category": "Vegetables",
+      "price": 2800,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 6,
+      "name": "Cauliflower",
+      "category": "Vegetables",
+      "price": 2600,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 20,
+      "name": "Cotton",
+      "category": "Cash Crops",
+      "price": 7200,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 10,
+      "name": "Cucumber",
+      "category": "Vegetables",
+      "price": 1700,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 24,
+      "name": "Garlic",
+      "category": "Vegetables",
+      "price": 8500,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 13,
+      "name": "Gram",
+      "category": "Pulses & Oilseeds",
+      "price": 5400,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 7,
+      "name": "Green Chilli",
+      "category": "Vegetables",
+      "price": 4200,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 14,
+      "name": "Groundnut",
+      "category": "Pulses & Oilseeds",
+      "price": 6100,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 18,
+      "name": "Jowar",
+      "category": "Grains",
+      "price": 3100,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 25,
+      "name": "Lemon",
+      "category": "Fruits",
+      "price": 5200,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 17,
+      "name": "Maize",
+      "category": "Grains",
+      "price": 2250,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 8,
+      "name": "Okra",
+      "category": "Vegetables",
+      "price": 3000,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 1,
+      "name": "Onion",
+      "category": "Vegetables",
+      "price": 2500,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 3,
+      "name": "Potato",
+      "category": "Vegetables",
+      "price": 1600,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 23,
+      "name": "Red Chilli",
+      "category": "Spices",
+      "price": 14500,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 16,
+      "name": "Rice",
+      "category": "Grains",
+      "price": 3400,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 11,
+      "name": "Soybean",
+      "category": "Pulses & Oilseeds",
+      "price": 4600,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 21,
+      "name": "Sugarcane",
+      "category": "Cash Crops",
+      "price": 350,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 2,
+      "name": "Tomato",
+      "category": "Vegetables",
+      "price": 1800,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 12,
+      "name": "Tur",
+      "category": "Pulses & Oilseeds",
+      "price": 7200,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 22,
+      "name": "Turmeric",
+      "category": "Spices",
+      "price": 12500,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    },
+    {
+      "id": 15,
+      "name": "Wheat",
+      "category": "Grains",
+      "price": 2650,
+      "unit": "quintal",
+      "market": "Main Market",
+      "updated_at": "2026-12-16 06:19:19"
+    }
+  ]
+}

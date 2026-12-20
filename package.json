@@ -1,0 +1,22 @@
+{
+  "name": "mandiboard-vanilla",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MandiBoard agricultural market price board using HTML, CSS, vanilla JavaScript, Express and SQLite",
+  "scripts": {
+    "start": "node server/src/index.js",
+    "dev": "node --watch server/src/index.js",
+    "seed": "node server/scripts/seed.js",
+    "test": "node --test server/tests/*.test.js",
+    "publish-static": "node server/scripts/publish-static.js",
+    "check-docs": "node -e \"console.log('See README.md and docs/ for the complete case study deliverables.')\""
+  },
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "express": "^4.22.1"
+  }
+}
